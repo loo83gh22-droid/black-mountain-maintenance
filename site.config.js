@@ -29,7 +29,7 @@ module.exports = {
 
   // Published starting prices. These are real floors pulled out of the invoice
   // history, not aspirations. $90 is both the lowest AND the median recurring
-  // visit rate across 43 jobs; $260 is the smallest clean-up ever quoted; $875
+  // visit rate across 43 jobs; $285 is a clean-up just invoiced (the smallest ever quoted was $260); $875
   // the smallest snow season. Someone will turn up holding you to these, so
   // only change them to numbers you would still take the work at.
   // Exterior Cleaning and Upgrades are deliberately absent: there is not
@@ -39,13 +39,13 @@ module.exports = {
       service: "Lawn &amp; Garden",
       price: "$90",
       unit: "a visit",
-      note: "Weekly or every second week through the season. Mowing, trimming, edging, and the clippings dealt with rather than left on your driveway.",
+      note: "Weekly through the season. Mowing, trimming, edging and whatever else you would like taken care of.",
     },
     {
       service: "Seasonal Clean-Ups",
-      price: "$260",
+      price: "$285",
       unit: "a clean-up",
-      note: "Spring or fall. Beds cut back and weeded, leaves cleared, hedges trimmed, and a final cut always part of the autumn one.",
+      note: "These vary depending on the time of year and your project.",
     },
     {
       service: "Winter Maintenance",
