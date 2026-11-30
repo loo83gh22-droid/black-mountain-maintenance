@@ -21,9 +21,14 @@ const PAGES = [
   {
     // Carries the search terms /residential used to hold, now that the home
     // page is the only page a homeowner lands on.
+    // "Landscaping" leads the title deliberately: it is the term people search,
+    // the strata page already ranked on it, and the home page did not carry it
+    // at all. Taking the word rather than renaming the business, which would
+    // mean a fresh BC registration, a redrawn logo lockup and restarting the
+    // truck decal quote.
     src: 'home.html', out: 'index.html', route: '/',
-    title: 'Kelowna Lawn Care, Clean-Ups & Snow | Black Mountain Maintenance',
-    description: 'Owner-operated lawn care, seasonal clean-ups, landscape upgrades and winter clearing in Black Mountain, Rutland and Kelowna. I quote the work and I do the work.',
+    title: 'Kelowna Landscaping, Lawn Care & Snow | Black Mountain Maintenance',
+    description: 'Owner-operated landscaping, lawn care, seasonal clean-ups and winter clearing in Black Mountain, Rutland and Kelowna. I quote the work and I do the work.',
   },
   // /residential and /about were removed 2026-11-16. The home page now tells
   // the whole story in order (who I am, what I do, how it went, the pictures),
@@ -42,7 +47,7 @@ const PAGES = [
   },
   {
     src: 'contact.html', out: 'contact.html', route: '/contact', nav: 'Request a Quote',
-    title: 'Request a Quote | Black Mountain Maintenance',
+    title: 'Request a Landscaping Quote | Black Mountain Maintenance',
     description: 'Request a free grounds maintenance quote for your Kelowna strata, commercial property or home. I reply within one business day.',
   },
   {
@@ -146,7 +151,7 @@ const schema = {
   telephone: '+1-' + config.phone,
   email: config.email,
   founder: config.ownerName,
-  description: 'Owner-operated lawn care, garden maintenance, seasonal clean-ups, winter clearing and landscape upgrades in Kelowna, BC. The owner quotes every property and does the work.',
+  description: 'Owner-operated landscaping, lawn care, garden maintenance, seasonal clean-ups and winter clearing in Kelowna, BC. The owner quotes every property and does the work.',
   // Named services so search engines can match the specific thing someone
   // typed, rather than guessing from the page copy.
   hasOfferCatalog: {
