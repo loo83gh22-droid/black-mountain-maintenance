@@ -357,6 +357,76 @@ img {
   }
 }
 
+/* STARTING PRICES. Same card shell as the services grid so the two sections
+   read as one system, with the figure doing the work instead of a list. */
+.price-card {
+  background: var(--card);
+  padding: 44px 40px;
+  border: 1px solid var(--border);
+}
+
+.price-card h3 {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--gray-light);
+  margin-bottom: 18px;
+}
+
+.price-figure {
+  font-family: var(--font-display);
+  font-size: 2.9rem;
+  line-height: 1;
+  font-weight: 700;
+  color: var(--white);
+  margin-bottom: 16px;
+}
+
+.price-from,
+.price-unit {
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  font-weight: 400;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+.price-note {
+  font-size: 0.95rem;
+  line-height: 1.65;
+  color: var(--gray);
+}
+
+.price-cta {
+  margin-top: 40px;
+  text-align: center;
+}
+
+.price-cta p {
+  color: var(--gray);
+  font-size: 0.95rem;
+  margin-bottom: 24px;
+}
+
+.price-cta-or {
+  display: block;
+  margin-top: 16px;
+  font-size: 0.9rem;
+  color: var(--gray);
+}
+
+@media (max-width: 900px) {
+  .price-card {
+    padding: 32px 24px;
+  }
+
+  .price-figure {
+    font-size: 2.4rem;
+  }
+}
+
 .service-card {
   background: var(--card);
   padding: 44px 40px;

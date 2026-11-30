@@ -171,6 +171,17 @@ const layout = fs.readFileSync(path.join(SRC, 'layout.html'), 'utf8');
 const base = {
   ...config,
   phoneHref: 'tel:' + config.phone.replace(/\D/g, ''),
+  // sms: links need the ?& for iOS and the ? for Android; ?& satisfies both.
+  smsHref:
+    'sms:+1' + config.phone.replace(/\D/g, '') +
+    '?&body=' + encodeURIComponent('Hi Rob, here is a photo of my place. Could you give me a price?'),
+  startingPricesHtml: (config.startingPrices || []).map(p => `
+        <div class="price-card reveal">
+          <h3>${p.service}</h3>
+          <p class="price-figure"><span class="price-from">from</span> ${p.price} <span class="price-unit">${p.unit}</span></p>
+          <p class="price-note">${p.note}</p>
+        </div>`).join('\n'),
+  hasStartingPrices: (config.startingPrices || []).length > 0,
   year: new Date().getFullYear(),
   serviceAreasText: listText(config.serviceAreas),
   reviewsHtml,

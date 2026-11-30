@@ -27,6 +27,34 @@ module.exports = {
 
   quoteReplyTime: "within one business day",
 
+  // Published starting prices. These are real floors pulled out of the invoice
+  // history, not aspirations. $90 is both the lowest AND the median recurring
+  // visit rate across 43 jobs; $260 is the smallest clean-up ever quoted; $875
+  // the smallest snow season. Someone will turn up holding you to these, so
+  // only change them to numbers you would still take the work at.
+  // Exterior Cleaning and Upgrades are deliberately absent: there is not
+  // enough history yet to put an honest floor on either.
+  startingPrices: [
+    {
+      service: "Lawn &amp; Garden",
+      price: "$90",
+      unit: "a visit",
+      note: "Weekly or every second week through the season. Mowing, trimming, edging, and the clippings dealt with rather than left on your driveway.",
+    },
+    {
+      service: "Seasonal Clean-Ups",
+      price: "$260",
+      unit: "a clean-up",
+      note: "Spring or fall. Beds cut back and weeded, leaves cleared, hedges trimmed, and a final cut always part of the autumn one.",
+    },
+    {
+      service: "Winter Maintenance",
+      price: "$875",
+      unit: "for the season",
+      note: "Driveways, walks and entries cleared by hand, however often it snows. A season price, not a per visit charge.",
+    },
+  ],
+
   // Shown on the Residential page. Change it with the season.
   seasonalNote: {
     title: "Winter driveway clearing is booking now",

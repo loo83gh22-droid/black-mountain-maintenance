@@ -13,7 +13,7 @@
         <a href="/contact" class="btn-primary">Request a Quote</a>
         <a href="#work" class="btn-secondary">See the work</a>
       </div>
-      <p class="hero-promise">I reply {{quoteReplyTime}} and walk the property myself. Or call <a href="{{phoneHref}}">{{phone}}</a>.</p>
+      <p class="hero-promise">Text a photo of your place to <a href="{{smsHref}}">{{phone}}</a> and I will come back with a number, {{quoteReplyTime}}. Then I walk the property myself before anything is final.</p>
     </div>
   </section>
 
@@ -151,6 +151,32 @@
        not do, or what a job costs, so the questions everyone has go unanswered
        on every site in the market. Answering them plainly is the cheapest
        advantage available here. -->
+{{#if hasStartingPrices}}
+  <!-- STARTING PRICES. Deliberately "from" figures, and deliberately real:
+       they are the actual floors out of the invoice history, not marketing
+       numbers. Edit them in site.config.js. The point is not to publish a
+       price list, it is to let someone deciding at 9pm on their phone know
+       whether they are in the right shop before they fill anything in.
+       Exterior Cleaning and Upgrades have no figure because there is not
+       enough history to put an honest one on them. -->
+  <section class="pricing" id="pricing">
+    <div class="container">
+      <div class="section-header center">
+        <h2 class="section-title">WHAT IT STARTS AT</h2>
+        <p class="work-context">Real numbers off real invoices, so you know roughly where you stand before you call. Small properties land near these. Bigger ones cost more, and I will tell you exactly how much before anything starts.</p>
+      </div>
+      <div class="services-grid">
+{{{startingPricesHtml}}}
+      </div>
+      <div class="price-cta reveal">
+        <p>Exterior cleaning and upgrade work is quoted per job, because the range is too wide for a starting price to mean anything.</p>
+        <a href="{{smsHref}}" class="btn-primary">Text a photo for a price</a>
+        <span class="price-cta-or">or <a href="/contact">send the details</a></span>
+      </div>
+    </div>
+  </section>
+{{/if}}
+
   <section class="answers" id="answers">
     <div class="container">
       <div class="section-header center">
@@ -160,7 +186,7 @@
       <div class="answers-grid">
         <div class="answer reveal">
           <h3>What does it cost?</h3>
-          <p>There is no price list, because no two properties are the same size. What I can promise is that the number is worked out in front of you rather than guessed, and you get it in writing before anything starts. A one-off clean-up is usually a day. Ongoing maintenance is a set price per visit, agreed before the first one.</p>
+          <p>There are starting prices above, and they are real ones off real invoices rather than numbers picked to look good. What there is not is a full price list, because no two properties are the same size. The number is worked out in front of you rather than guessed, and you get it in writing before anything starts. A one-off clean-up is usually a day. Ongoing maintenance is a set price per visit, agreed before the first one.</p>
         </div>
         <div class="answer reveal">
           <h3>Is my job too small?</h3>
