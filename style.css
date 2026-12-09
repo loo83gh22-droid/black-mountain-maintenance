@@ -89,17 +89,56 @@ img {
 .nav-links {
   display: flex;
   align-items: center;
-  gap: 40px;
+  gap: 22px;
 }
 
 .nav-links a {
   font-family: var(--font-display);
-  font-size: 14px;
+  font-size: 12.5px;
   font-weight: 600;
-  letter-spacing: 0.12em;
+  letter-spacing: 0.07em;
   text-transform: uppercase;
   color: var(--gray-light);
+  white-space: nowrap;
   transition: color 0.2s;
+}
+
+/* The section links sit under the logo, so they get a hover underline to
+   read as a row of tabs rather than a run-on sentence. */
+.nav-links .nav-section {
+  padding: 4px 0;
+  border-bottom: 2px solid transparent;
+  transition: color 0.2s, border-color 0.2s;
+}
+
+.nav-links .nav-section:hover,
+.nav-links .nav-section:focus-visible {
+  border-bottom-color: var(--gold);
+}
+
+/* Seven tabs plus a button need the room. Below this the hamburger takes
+   over, which is why the drawer carries the same links. */
+@media (max-width: 1140px) {
+  .nav-links a:not(.nav-cta) {
+    display: none;
+  }
+
+  /* .nav prefix so this beats the base .nav-hamburger rule further down. */
+  .nav .nav-hamburger {
+    display: flex;
+  }
+}
+
+@media (max-width: 1280px) {
+  .nav,
+  .nav.scrolled {
+    padding-left: 28px;
+    padding-right: 28px;
+  }
+
+  .nav-links {
+    gap: 16px;
+  }
 }
 
 .nav-links a:hover {
@@ -1444,62 +1483,13 @@ summary:focus-visible {
 }
 
 /* =====================
-   SECTION NAV, WHERE, WHO FOR
+   WHERE, WHO FOR
    ===================== */
 
-/* The home page is long. The header only carries page links, so until this
-   strip existed the only way to reach a section was to scroll through every
-   section above it. Sticks below the fixed header once the hero is gone,
-   and scrolls sideways on a phone rather than stacking into three rows. */
-.section-nav {
-  position: sticky;
-  top: 68px;
-  z-index: 90;
-  background: rgba(8, 8, 8, 0.95);
-  backdrop-filter: blur(12px);
-  border-top: 1px solid var(--border);
-  border-bottom: 1px solid var(--border);
-}
-
-.section-nav-inner {
-  display: flex;
-  max-width: 1160px;
-  margin: 0 auto;
-  padding: 0 20px;
-  overflow-x: auto;
-  scrollbar-width: none;
-  -ms-overflow-style: none;
-}
-
-.section-nav-inner::-webkit-scrollbar {
-  display: none;
-}
-
-.section-nav a {
-  flex: none;
-  padding: 13px 14px;
-  font-family: var(--font-display);
-  font-size: 13px;
-  font-weight: 600;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: var(--gray-light);
-  text-decoration: none;
-  white-space: nowrap;
-  border-bottom: 2px solid transparent;
-  transition: color 0.2s, border-color 0.2s;
-}
-
-.section-nav a:hover,
-.section-nav a:focus-visible {
-  color: var(--white);
-  border-bottom-color: var(--gold);
-}
-
 /* Anchor jumps used to land under the fixed header, which hid the heading
-   you had just asked for. Clear the header and the sticky strip. */
+   you had just asked for. Clear the header. */
 section[id] {
-  scroll-margin-top: 120px;
+  scroll-margin-top: 92px;
 }
 
 .areas,
@@ -1575,21 +1565,8 @@ section[id] {
 }
 
 @media (max-width: 900px) {
-  .section-nav {
-    top: 68px;
-  }
-
-  .section-nav-inner {
-    padding: 0 12px;
-  }
-
-  .section-nav a {
-    padding: 12px 11px;
-    font-size: 12px;
-  }
-
   section[id] {
-    scroll-margin-top: 116px;
+    scroll-margin-top: 84px;
   }
 
   .areas,

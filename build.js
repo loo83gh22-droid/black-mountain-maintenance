@@ -41,7 +41,10 @@ const PAGES = [
   // options, communication, paperwork. None of that belongs on the home page,
   // and it ranks for "strata landscaping Kelowna".
   {
-    src: 'strata.html', out: 'strata-property-managers.html', route: '/strata-property-managers', nav: 'For Strata',
+    // Out of the header 2026-12-08: the header carries the home page
+    // sections now. Still reached from the WHO I WORK FOR card on the home
+    // page, and it still ranks on its own.
+    src: 'strata.html', out: 'strata-property-managers.html', route: '/strata-property-managers',
     title: 'Strata Landscaping & Grounds Maintenance Kelowna | Black Mountain Maintenance',
     description: 'Seasonal and multi-year grounds maintenance for Kelowna stratas and property managers. Photo updates, a direct line to the owner, quiet equipment.',
   },
@@ -60,6 +63,20 @@ const PAGES = [
 ];
 
 const NAV = PAGES.filter(p => p.nav);
+
+// The home page sections, carried in the header so every part of the site is
+// one click away instead of a scroll away. This replaced a separate sticky
+// strip under the hero. Absolute hrefs so they also work from /contact and
+// /strata-property-managers.
+const SECTION_NAV = [
+  { href: '/#services', label: 'What I do' },
+  { href: '/#pricing', label: 'Prices' },
+  { href: '/#where', label: 'Where' },
+  { href: '/#who-for', label: 'Who for' },
+  { href: '/#work', label: 'The work' },
+  { href: '/#testimonials', label: 'Reviews' },
+  { href: '/#answers', label: 'Questions' },
+];
 
 // ---------- template engine ----------
 
@@ -133,12 +150,15 @@ const serviceAreasItems = config.serviceAreas
   .map(a => `<span class="area-chip">${escapeHtml(a)}</span>`).join('\n        ');
 
 function navHtml(page, mobile) {
-  return NAV.map(p => {
+  const sections = SECTION_NAV.map(s =>
+    `<a href="${s.href}" class="nav-section">${escapeHtml(s.label)}</a>`);
+  const pages = NAV.map(p => {
     const isCta = p.route === '/contact';
     const cls = isCta ? (mobile ? 'mobile-nav-cta' : 'nav-cta') : (p.route === page.route ? 'active' : '');
     const current = p.route === page.route ? ' aria-current="page"' : '';
     return `<a href="${p.route}"${cls ? ` class="${cls}"` : ''}${current}>${escapeHtml(p.nav)}</a>`;
-  }).join('\n      ');
+  });
+  return [...sections, ...pages].join('\n      ');
 }
 
 const schema = {
