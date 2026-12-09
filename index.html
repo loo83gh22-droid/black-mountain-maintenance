@@ -179,63 +179,22 @@
     </div>
   </section>
 
-  <!-- TRUST STRIP. Quiet battery equipment used to lead here, but every
-       competitor in Kelowna now claims it, so it is table stakes rather than
-       a reason to pick me. These three are things the others cannot say.
-       The first one used to end "No crew, no rotation" — that read as a
-       capacity limit to exactly the strata and commercial buyers we want. -->
-  <section class="trust" aria-label="Why choose Black Mountain Maintenance">
-    <div class="container">
-      <ul class="trust-grid trust-grid--3">
-        <li class="trust-item reveal">
-          <span class="trust-value">Run By The Owner</span>
-          <span class="trust-label">The person who quotes your property is the person responsible for it. Behind that, ten years building a landscape and snow company that grew to forty-five staff.</span>
-        </li>
-        <li class="trust-item reveal">
-          <span class="trust-value">Measured, Not Guessed</span>
-          <span class="trust-label">I measure the beds, the lawn and the distances, so the number you get is worked out rather than eyeballed.</span>
-        </li>
-        <li class="trust-item reveal">
-          <span class="trust-value">A Little Less Of A Disturbance</span>
-          <span class="trust-label">All battery, no two-stroke scream. I can start early and be gone before the coffee is cold, and your neighbours are none the wiser.</span>
-        </li>
-      </ul>
+  <!-- SECTION NAV. The page is long and the header only carries page links,
+       so there was no way to reach a section without scrolling past every
+       section above it. Sticks under the header once the hero is gone, and
+       scrolls sideways on a phone rather than wrapping to three rows. -->
+  <nav class="section-nav" aria-label="Sections of this page">
+    <div class="section-nav-inner">
+      <a href="#services">What I do</a>
+      <a href="#pricing">Prices</a>
+      <a href="#where">Where</a>
+      <a href="#who-for">Who for</a>
+      <a href="#who">Who I am</a>
+      <a href="#work">The work</a>
+      <a href="#testimonials">Reviews</a>
+      <a href="#answers">Questions</a>
     </div>
-  </section>
-
-  <!-- WHO: the present. Moved onto the home page because the person IS the
-       differentiator, and this used to sit on /about where almost nobody
-       goes. Careful here: "hands on" must not read as "one guy with a mower".
-       Owner accountability yes, limited capacity no. -->
-  <section class="about" id="who">
-    <div class="about-inner">
-      <div class="about-text">
-        <span class="section-tag">Who you are dealing with</span>
-        <h2 class="section-title">YOU DEAL WITH THE OWNER</h2>
-        <p>I am Rob Thompson. I quote your property, I am on site doing the work, and when something needs saying you hear it from me rather than from an office. What sits behind that is a career spent running landscape and snow operations, not just working in them. Single family homes, businesses and stratas.</p>
-        <p>I spent ten years in landscaping in Fort McMurray, two running my own company and eight as a partner in Creative Industries, where we grew from $600,000 to $7 million a year with 45 staff across landscape, construction and snow. I was the one scheduling the crews, pricing the contracts and answering to the clients when it went wrong. I then ran the parking lot operations division for Mountain Home Services across the Okanagan, from Armstrong to Peachland. I studied Geography and started out as an environmental technologist. I live here in Kelowna with my wife and our two boys.</p>
-        <h3 class="about-subhead">How I work</h3>
-        <ul class="about-list">
-          <li><span class="check">&#10003;</span> Show up when I said I would</li>
-          <li><span class="check">&#10003;</span> Say what it will cost before I start</li>
-          <li><span class="check">&#10003;</span> Tell you when something does not need doing</li>
-          <li><span class="check">&#10003;</span> Leave every property better than I found it</li>
-        </ul>
-      </div>
-      <div class="about-visual">
-        <!-- Deliberately NOT the truck portrait from the hero. The same photo
-             twice on one page is a wasted slot, and on a page that sells on
-             pictures the work is the better answer to "who is this". -->
-        <figure class="about-figure">
-          <picture>
-            <source srcset="/work/who-1.webp" type="image/webp">
-            <img class="about-photo" src="/work/who-1.jpg" alt="A finished front bed at a Kelowna home: ornamental grasses and blue fescue set in pale crushed rock, with feature stone and a clean edge cut against the lawn" width="900" height="1200" loading="lazy" decoding="async" />
-          </picture>
-          <figcaption>A front bed finished in stone. The grasses stayed, the rest was rebuilt around them.</figcaption>
-        </figure>
-      </div>
-    </div>
-  </section>
+  </nav>
 
   <!-- WHAT: four services, no longer split by who is buying. -->
   <section class="services" id="services">
@@ -321,10 +280,6 @@
     </div>
   </section>
 
-  <!-- STRAIGHT ANSWERS. None of the Kelowna competitors say what they will
-       not do, or what a job costs, so the questions everyone has go unanswered
-       on every site in the market. Answering them plainly is the cheapest
-       advantage available here. -->
 
   <!-- STARTING PRICES. Deliberately "from" figures, and deliberately real:
        they are the actual floors out of the invoice history, not marketing
@@ -368,147 +323,111 @@
   </section>
 
 
-  <section class="answers" id="answers">
+  <!-- WHERE. The neighbourhood names were computed in build.js and left
+       unused when /service-area was removed, so the page stopped answering
+       "do you come out this far" anywhere above the footer. -->
+  <section class="areas" id="where">
     <div class="container">
       <div class="section-header center">
-        <h2 class="section-title">STRAIGHT ANSWERS</h2>
-        <p class="work-context">The things everybody wonders before they call, and almost nobody asks.</p>
+        <h2 class="section-title">WHERE I WORK</h2>
+        <p class="work-context">Kelowna, and close to home on purpose. Nearly everything I look after sits within about fifteen minutes of my own driveway, which is how I get to you quickly and keep turning up.</p>
       </div>
-      <div class="answers-grid">
-        <div class="answer reveal">
-          <h3>What does it cost?</h3>
-          <p>The starting prices above are real ones off real invoices, not numbers picked because they look good on a website. What you will not find is a full price list, because no two yards are the same size and anybody handing you one has not seen yours. Your number gets worked out in front of you and put in writing before a single thing happens. A one-off clean-up is usually a day. Ongoing maintenance is a set price per visit, agreed before the first one.</p>
+      <div class="area-chips reveal">
+        <span class="area-chip">Black Mountain</span>
+        <span class="area-chip">Kirschner Mountain</span>
+        <span class="area-chip">Kettle Valley</span>
+        <span class="area-chip">Rutland</span>
+        <span class="area-chip">Glenmore</span>
+        <span class="area-chip">Joe Rich</span>
+      </div>
+      <p class="area-note">Not on the list? If you are in Kelowna it is still worth asking. <a href="/contact">Send me the address</a>.</p>
+    </div>
+  </section>
+
+  <!-- WHO FOR. The three buyers, each with the one thing that differs for
+       them. The strata card is the only route to the strata page from the
+       body of the home page. -->
+  <section class="audience" id="who-for">
+    <div class="container">
+      <div class="section-header center">
+        <h2 class="section-title">WHO I WORK FOR</h2>
+        <p class="work-context">Same standard whoever is paying. What changes is the paperwork.</p>
+      </div>
+      <div class="audience-grid">
+        <div class="audience-card reveal">
+          <h3>Homes</h3>
+          <p>Weekly maintenance through the season, one-off clean-ups, and the jobs that have been on the list since spring. One overgrown bed is a perfectly good place to start.</p>
         </div>
-        <div class="answer reveal">
-          <h3>Is my job too small?</h3>
-          <p>No, and I mean that. One overgrown bed is a perfectly good way to meet. Plenty of the properties I look after every week started as a single job someone had been quietly avoiding since spring. And if it honestly is not worth paying me for, I will say so and you can keep your money.</p>
+        <div class="audience-card reveal">
+          <h3>Businesses</h3>
+          <p>Frontages, boulevards and entries kept tidy the year round. All battery, so I can start early and be finished before you open.</p>
         </div>
-        <div class="answer reveal">
-          <h3>What do you not do?</h3>
-          <p>No parking lots, no fencing, no structural work. Walks, steps and entries in winter, yes, by hand. Pruning and smaller tree work, yes. Taking down anything big, or anything near a power line, belongs to someone with the right ticket and the right machine, and I would rather pass you a good name than have a go at it.</p>
-        </div>
-        <div class="answer reveal">
-          <h3>How soon can you look at it?</h3>
-          <p>Usually inside a week, mostly because everything I look after sits within about fifteen minutes of my own driveway. I reply within one business day. The quote comes after I have walked the property, never before, because a price given down the phone is just a guess.</p>
+        <div class="audience-card reveal">
+          <h3>Stratas</h3>
+          <p>Seasonal and multi-year grounds contracts, photo updates for the council, and a direct line to the person who is on site.</p>
+          <a href="/strata-property-managers" class="card-link">For strata and property managers &rarr;</a>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- PROCESS -->
-  <section class="process" id="process">
+  <!-- TRUST STRIP. Quiet battery equipment used to lead here, but every
+       competitor in Kelowna now claims it, so it is table stakes rather than
+       a reason to pick me. These three are things the others cannot say.
+       The first one used to end "No crew, no rotation" — that read as a
+       capacity limit to exactly the strata and commercial buyers we want. -->
+  <section class="trust" aria-label="Why choose Black Mountain Maintenance">
     <div class="container">
-      <div class="section-header center">
-        <h2 class="section-title">HOW IT WORKS</h2>
-      </div>
-      <div class="process-grid">
-        <div class="process-step reveal">
-          <span class="process-number">01</span>
-          <h3>Reach out</h3>
-          <p>Call, text me a photo, or send a note with your address and what is bugging you.</p>
-        </div>
-        <div class="process-step reveal">
-          <span class="process-number">02</span>
-          <h3>I walk your property</h3>
-          <p>We walk it together so you can point at the bits that annoy you. I measure the beds, the lawn and the access while I am there, and the price follows in writing.</p>
-        </div>
-        <div class="process-step reveal">
-          <span class="process-number">03</span>
-          <h3>I get it done</h3>
-          <p>Once you are happy, I get to work. Then I keep turning up, season after season, so you stop having to think about it.</p>
-        </div>
-      </div>
+      <ul class="trust-grid trust-grid--3">
+        <li class="trust-item reveal">
+          <span class="trust-value">Run By The Owner</span>
+          <span class="trust-label">The person who quotes your property is the person responsible for it. Behind that, ten years building a landscape and snow company that grew to forty-five staff.</span>
+        </li>
+        <li class="trust-item reveal">
+          <span class="trust-value">Measured, Not Guessed</span>
+          <span class="trust-label">I measure the beds, the lawn and the distances, so the number you get is worked out rather than eyeballed.</span>
+        </li>
+        <li class="trust-item reveal">
+          <span class="trust-value">A Little Less Of A Disturbance</span>
+          <span class="trust-label">All battery, no two-stroke scream. I can start early and be gone before the coffee is cold, and your neighbours are none the wiser.</span>
+        </li>
+      </ul>
     </div>
   </section>
 
-
-  <!-- REVIEWS: edit src/data/reviews.json. Only five-star entries are built in
-       (build.js filters on rating). Every one of them is in the HTML so the
-       text is indexable; CSS shows the first three and the script below
-       shuffles the order on each load, so a repeat visitor sees a different
-       three. Nothing is fetched from Google at run time. -->
-  <section class="testimonials" id="testimonials">
-    <div class="container">
-      <div class="section-header center">
-        <h2 class="section-title">WHAT CLIENTS SAY</h2>
+  <!-- WHO: the present. Moved onto the home page because the person IS the
+       differentiator, and this used to sit on /about where almost nobody
+       goes. Careful here: "hands on" must not read as "one guy with a mower".
+       Owner accountability yes, limited capacity no. -->
+  <section class="about" id="who">
+    <div class="about-inner">
+      <div class="about-text">
+        <span class="section-tag">Who you are dealing with</span>
+        <h2 class="section-title">YOU DEAL WITH THE OWNER</h2>
+        <p>I am Rob Thompson. I quote your property, I am on site doing the work, and when something needs saying you hear it from me rather than from an office. What sits behind that is a career spent running landscape and snow operations, not just working in them. Single family homes, businesses and stratas.</p>
+        <p>I spent ten years in landscaping in Fort McMurray, two running my own company and eight as a partner in Creative Industries, where we grew from $600,000 to $7 million a year with 45 staff across landscape, construction and snow. I was the one scheduling the crews, pricing the contracts and answering to the clients when it went wrong. I then ran the parking lot operations division for Mountain Home Services across the Okanagan, from Armstrong to Peachland. I studied Geography and started out as an environmental technologist. I live here in Kelowna with my wife and our two boys.</p>
+        <h3 class="about-subhead">How I work</h3>
+        <ul class="about-list">
+          <li><span class="check">&#10003;</span> Show up when I said I would</li>
+          <li><span class="check">&#10003;</span> Say what it will cost before I start</li>
+          <li><span class="check">&#10003;</span> Tell you when something does not need doing</li>
+          <li><span class="check">&#10003;</span> Leave every property better than I found it</li>
+        </ul>
       </div>
-      <div class="testimonials-grid" id="testimonials-grid">
-
-        <div class="testimonial-card reveal">
-          <div class="testimonial-stars" aria-label="5 stars">★★★★★</div>
-          <blockquote class="testimonial-quote">"If I could give Rob 50 stars I would. My yard was overgrown and I was feeling defeated and overwhelmed with the budget I had to work with. Rob was responsive, kind, timely, budget conscious, and the quality of his work is 11/10. The difference in my yard and the way I feel about my property is astounding!"</blockquote>
-          <div class="testimonial-author">
-            <span class="testimonial-name">Jen Jefferies</span>
-            <span class="testimonial-location">Kelowna, BC &middot; Google review</span>
-          </div>
-        </div>
-
-        <div class="testimonial-card reveal">
-          <div class="testimonial-stars" aria-label="5 stars">★★★★★</div>
-          <blockquote class="testimonial-quote">"Hands down the best property maintenance in Kelowna! Having been burned by other services in the past, we were skeptical — but Rob blew all our expectations out of the water. He showed up exactly when he said he would, and the progress he made in one afternoon was astounding. He wouldn't even accept payment until every last bit of debris was hauled away and the job was 100% complete."</blockquote>
-          <div class="testimonial-author">
-            <span class="testimonial-name">Terry Jefferies</span>
-            <span class="testimonial-location">Kelowna, BC &middot; Google review</span>
-          </div>
-        </div>
-
-        <div class="testimonial-card reveal">
-          <div class="testimonial-stars" aria-label="5 stars">★★★★★</div>
-          <blockquote class="testimonial-quote">"Definitely a five star review. He is an excellent communicator, knows exactly what to do, trustworthy, and his services are exceptional. I needed a long overdue yard clean up and garbage haul, I couldn't get through it also I know I needed a maintenance professional, for my own sanity. My friend recommended Rob at Black Mountain Maintenance and he got the job done. Thank YOU Rob!"</blockquote>
-          <div class="testimonial-author">
-            <span class="testimonial-name">Melissa Johnson</span>
-            <span class="testimonial-location">Kelowna, BC &middot; Google review</span>
-          </div>
-        </div>
-
-        <div class="testimonial-card reveal">
-          <div class="testimonial-stars" aria-label="5 stars">★★★★★</div>
-          <blockquote class="testimonial-quote">"I was very impressed with Rob's work in our yard. Everything was neat and tidy when he finished. I will definitely be using his services in the future!"</blockquote>
-          <div class="testimonial-author">
-            <span class="testimonial-name">Elizabeth Henly</span>
-            <span class="testimonial-location">Kelowna, BC &middot; Google review</span>
-          </div>
-        </div>
-
-        <div class="testimonial-card reveal">
-          <div class="testimonial-stars" aria-label="5 stars">★★★★★</div>
-          <blockquote class="testimonial-quote">"Rob from Black Mountain Maintenance did a great job cutting down growth on our back slope."</blockquote>
-          <div class="testimonial-author">
-            <span class="testimonial-name">Gregg Gallo</span>
-            <span class="testimonial-location">Kelowna, BC &middot; Google review</span>
-          </div>
-        </div>
-      </div>
-      <script>
-        /* Fisher-Yates on the cards already in the DOM. Runs before paint
-           because the script sits directly after the grid, so there is no
-           visible reshuffle. Wrapped in try/catch: if anything here throws,
-           the first three cards show and the page is still correct. */
-        (function () {
-          try {
-            var g = document.getElementById('testimonials-grid');
-            if (!g) return;
-            var cards = Array.prototype.slice.call(g.children);
-            if (cards.length < 4) return;
-            for (var i = cards.length - 1; i > 0; i--) {
-              var j = Math.floor(Math.random() * (i + 1));
-              var t = cards[i]; cards[i] = cards[j]; cards[j] = t;
-            }
-            var frag = document.createDocumentFragment();
-            cards.forEach(function (c) { frag.appendChild(c); });
-            g.appendChild(frag);
-          } catch (e) { /* leave the original order */ }
-        })();
-      </script>
-      <div class="review-prompt reveal">
-        <div class="review-prompt-stars" aria-hidden="true">★★★★★</div>
-        <p>Worked with me? I would love to hear how it went.</p>
-        <a href="https://g.page/r/CY1GS3N-7jVCEBM/review" target="_blank" rel="noopener" class="btn-primary review-prompt-btn">Leave a Google review</a>
+      <div class="about-visual">
+        <!-- Deliberately NOT the truck portrait from the hero. The same photo
+             twice on one page is a wasted slot, and on a page that sells on
+             pictures the work is the better answer to "who is this". -->
+        <figure class="about-figure">
+          <picture>
+            <source srcset="/work/who-1.webp" type="image/webp">
+            <img class="about-photo" src="/work/who-1.jpg" alt="A finished front bed at a Kelowna home: ornamental grasses and blue fescue set in pale crushed rock, with feature stone and a clean edge cut against the lawn" width="900" height="1200" loading="lazy" decoding="async" />
+          </picture>
+          <figcaption>A front bed finished in stone. The grasses stayed, the rest was rebuilt around them.</figcaption>
+        </figure>
       </div>
     </div>
   </section>
-
-
 
   <!-- RECENT WORK: before/after cards. Each image is a single side-by-side JPG
        so there is no slider to load or break; WebP first with a JPG fallback. -->
@@ -754,6 +673,152 @@
       </figure>
 
       <p class="work-cta">Got a project in mind rather than a clean-up? <a href="/contact">Tell me what you are thinking</a>.</p>
+    </div>
+  </section>
+
+
+  <!-- REVIEWS: edit src/data/reviews.json. Only five-star entries are built in
+       (build.js filters on rating). Every one of them is in the HTML so the
+       text is indexable; CSS shows the first three and the script below
+       shuffles the order on each load, so a repeat visitor sees a different
+       three. Nothing is fetched from Google at run time. -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header center">
+        <h2 class="section-title">WHAT CLIENTS SAY</h2>
+      </div>
+      <div class="testimonials-grid" id="testimonials-grid">
+
+        <div class="testimonial-card reveal">
+          <div class="testimonial-stars" aria-label="5 stars">★★★★★</div>
+          <blockquote class="testimonial-quote">"If I could give Rob 50 stars I would. My yard was overgrown and I was feeling defeated and overwhelmed with the budget I had to work with. Rob was responsive, kind, timely, budget conscious, and the quality of his work is 11/10. The difference in my yard and the way I feel about my property is astounding!"</blockquote>
+          <div class="testimonial-author">
+            <span class="testimonial-name">Jen Jefferies</span>
+            <span class="testimonial-location">Kelowna, BC &middot; Google review</span>
+          </div>
+        </div>
+
+        <div class="testimonial-card reveal">
+          <div class="testimonial-stars" aria-label="5 stars">★★★★★</div>
+          <blockquote class="testimonial-quote">"Hands down the best property maintenance in Kelowna! Having been burned by other services in the past, we were skeptical — but Rob blew all our expectations out of the water. He showed up exactly when he said he would, and the progress he made in one afternoon was astounding. He wouldn't even accept payment until every last bit of debris was hauled away and the job was 100% complete."</blockquote>
+          <div class="testimonial-author">
+            <span class="testimonial-name">Terry Jefferies</span>
+            <span class="testimonial-location">Kelowna, BC &middot; Google review</span>
+          </div>
+        </div>
+
+        <div class="testimonial-card reveal">
+          <div class="testimonial-stars" aria-label="5 stars">★★★★★</div>
+          <blockquote class="testimonial-quote">"Definitely a five star review. He is an excellent communicator, knows exactly what to do, trustworthy, and his services are exceptional. I needed a long overdue yard clean up and garbage haul, I couldn't get through it also I know I needed a maintenance professional, for my own sanity. My friend recommended Rob at Black Mountain Maintenance and he got the job done. Thank YOU Rob!"</blockquote>
+          <div class="testimonial-author">
+            <span class="testimonial-name">Melissa Johnson</span>
+            <span class="testimonial-location">Kelowna, BC &middot; Google review</span>
+          </div>
+        </div>
+
+        <div class="testimonial-card reveal">
+          <div class="testimonial-stars" aria-label="5 stars">★★★★★</div>
+          <blockquote class="testimonial-quote">"I was very impressed with Rob's work in our yard. Everything was neat and tidy when he finished. I will definitely be using his services in the future!"</blockquote>
+          <div class="testimonial-author">
+            <span class="testimonial-name">Elizabeth Henly</span>
+            <span class="testimonial-location">Kelowna, BC &middot; Google review</span>
+          </div>
+        </div>
+
+        <div class="testimonial-card reveal">
+          <div class="testimonial-stars" aria-label="5 stars">★★★★★</div>
+          <blockquote class="testimonial-quote">"Rob from Black Mountain Maintenance did a great job cutting down growth on our back slope."</blockquote>
+          <div class="testimonial-author">
+            <span class="testimonial-name">Gregg Gallo</span>
+            <span class="testimonial-location">Kelowna, BC &middot; Google review</span>
+          </div>
+        </div>
+      </div>
+      <script>
+        /* Fisher-Yates on the cards already in the DOM. Runs before paint
+           because the script sits directly after the grid, so there is no
+           visible reshuffle. Wrapped in try/catch: if anything here throws,
+           the first three cards show and the page is still correct. */
+        (function () {
+          try {
+            var g = document.getElementById('testimonials-grid');
+            if (!g) return;
+            var cards = Array.prototype.slice.call(g.children);
+            if (cards.length < 4) return;
+            for (var i = cards.length - 1; i > 0; i--) {
+              var j = Math.floor(Math.random() * (i + 1));
+              var t = cards[i]; cards[i] = cards[j]; cards[j] = t;
+            }
+            var frag = document.createDocumentFragment();
+            cards.forEach(function (c) { frag.appendChild(c); });
+            g.appendChild(frag);
+          } catch (e) { /* leave the original order */ }
+        })();
+      </script>
+      <div class="review-prompt reveal">
+        <div class="review-prompt-stars" aria-hidden="true">★★★★★</div>
+        <p>Worked with me? I would love to hear how it went.</p>
+        <a href="https://g.page/r/CY1GS3N-7jVCEBM/review" target="_blank" rel="noopener" class="btn-primary review-prompt-btn">Leave a Google review</a>
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- PROCESS -->
+  <section class="process" id="process">
+    <div class="container">
+      <div class="section-header center">
+        <h2 class="section-title">HOW IT WORKS</h2>
+      </div>
+      <div class="process-grid">
+        <div class="process-step reveal">
+          <span class="process-number">01</span>
+          <h3>Reach out</h3>
+          <p>Call, text me a photo, or send a note with your address and what is bugging you.</p>
+        </div>
+        <div class="process-step reveal">
+          <span class="process-number">02</span>
+          <h3>I walk your property</h3>
+          <p>We walk it together so you can point at the bits that annoy you. I measure the beds, the lawn and the access while I am there, and the price follows in writing.</p>
+        </div>
+        <div class="process-step reveal">
+          <span class="process-number">03</span>
+          <h3>I get it done</h3>
+          <p>Once you are happy, I get to work. Then I keep turning up, season after season, so you stop having to think about it.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STRAIGHT ANSWERS. None of the Kelowna competitors say what they will
+       not do, or what a job costs, so the questions everyone has go unanswered
+       on every site in the market. Answering them plainly is the cheapest
+       advantage available here. -->
+  <section class="answers" id="answers">
+    <div class="container">
+      <div class="section-header center">
+        <h2 class="section-title">STRAIGHT ANSWERS</h2>
+        <p class="work-context">The things everybody wonders before they call, and almost nobody asks.</p>
+      </div>
+      <div class="answers-grid">
+        <div class="answer reveal">
+          <h3>What does it cost?</h3>
+          <p>The starting prices above are real ones off real invoices, not numbers picked because they look good on a website. What you will not find is a full price list, because no two yards are the same size and anybody handing you one has not seen yours. Your number gets worked out in front of you and put in writing before a single thing happens. A one-off clean-up is usually a day. Ongoing maintenance is a set price per visit, agreed before the first one.</p>
+        </div>
+        <div class="answer reveal">
+          <h3>Is my job too small?</h3>
+          <p>No, and I mean that. One overgrown bed is a perfectly good way to meet. Plenty of the properties I look after every week started as a single job someone had been quietly avoiding since spring. And if it honestly is not worth paying me for, I will say so and you can keep your money.</p>
+        </div>
+        <div class="answer reveal">
+          <h3>What do you not do?</h3>
+          <p>No parking lots, no fencing, no structural work. Walks, steps and entries in winter, yes, by hand. Pruning and smaller tree work, yes. Taking down anything big, or anything near a power line, belongs to someone with the right ticket and the right machine, and I would rather pass you a good name than have a go at it.</p>
+        </div>
+        <div class="answer reveal">
+          <h3>How soon can you look at it?</h3>
+          <p>Usually inside a week, mostly because everything I look after sits within about fifteen minutes of my own driveway. I reply within one business day. The quote comes after I have walked the property, never before, because a price given down the phone is just a guess.</p>
+        </div>
+      </div>
     </div>
   </section>
 

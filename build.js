@@ -189,6 +189,7 @@ const base = {
   hasStartingPrices: (config.startingPrices || []).length > 0,
   year: new Date().getFullYear(),
   serviceAreasText: listText(config.serviceAreas),
+  serviceAreasItems,
   reviewsHtml,
   hasReviews: reviews.length > 0,
   credentialsItems,
