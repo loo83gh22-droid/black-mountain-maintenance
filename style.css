@@ -2130,6 +2130,40 @@ summary:focus-visible {
   }
 }
 
+/* A photo led project card: the shots carry it, with one line of context
+   instead of a stepped write-up. Used where the work speaks for itself and
+   a three step explanation would read as padding. */
+.project--simple .project-body {
+  padding-bottom: 8px;
+}
+
+@media (min-width: 900px) {
+  .project--simple {
+    grid-template-columns: 1fr;
+  }
+  .project--simple .project-hero,
+  .project--simple .project-body,
+  .project--simple .project-details {
+    grid-column: 1;
+  }
+  .project--simple .project-hero {
+    grid-row: 1;
+    height: auto;
+  }
+  .project--simple .project-hero img {
+    height: auto;
+    aspect-ratio: 16 / 9;
+  }
+  .project--simple .project-body {
+    grid-row: 2;
+    padding: 32px 40px 24px;
+  }
+  .project--simple .project-details {
+    grid-row: 3;
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
 /* =====================
    INNER PAGES
    ===================== */
