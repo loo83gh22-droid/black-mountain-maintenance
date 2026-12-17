@@ -28,7 +28,7 @@ const PAGES = [
     // truck decal quote.
     src: 'home.html', out: 'index.html', route: '/',
     title: 'Kelowna Landscaping, Lawn Care & Snow | Black Mountain Maintenance',
-    description: 'Owner-operated landscaping, lawn care, seasonal clean-ups and winter clearing in Black Mountain, Rutland and Kelowna. I quote the work and I do the work.',
+    description: 'Owner-operated landscaping, lawn care, seasonal clean-ups and winter clearing in Black Mountain, Rutland and Kelowna. All-electric equipment.',
   },
   // /residential and /about were removed 2026-11-16. The home page now tells
   // the whole story in order (who I am, what I do, how it went, the pictures),
