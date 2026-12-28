@@ -379,6 +379,7 @@ img {
 }
 
 .services .section-header { margin-bottom: 44px; }
+.section-lede { max-width: 640px; margin-bottom: 32px; }
 
 .services-grid {
   display: grid;
