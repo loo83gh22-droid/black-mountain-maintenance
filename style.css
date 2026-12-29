@@ -2483,7 +2483,7 @@ section[id] {
 .answers-grid {
   margin-top: 56px;
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 2px;
 }
 
