@@ -8,6 +8,7 @@
   },
   {
     "name": "Terry Jefferies",
+    "strataPage": true,
     "location": "Kelowna, BC",
     "source": "Google review",
     "quote": "Hands down the best property maintenance in Kelowna! Having been burned by other services in the past, we were skeptical — but Rob blew all our expectations out of the water. He showed up exactly when he said he would, and the progress he made in one afternoon was astounding. He wouldn't even accept payment until every last bit of debris was hauled away and the job was 100% complete.",
@@ -15,6 +16,7 @@
   },
   {
     "name": "Melissa Johnson",
+    "strataPage": true,
     "location": "Kelowna, BC",
     "source": "Google review",
     "rating": 5,

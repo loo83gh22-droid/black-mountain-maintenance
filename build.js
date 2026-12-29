@@ -124,15 +124,18 @@ const listText = items => items.length < 2 ? items.join('')
 // time: no API, no key, no extra request, and it still works with JS off.
 const reviews = JSON.parse(fs.readFileSync(path.join(SRC, 'data', 'reviews.json'), 'utf8'))
   .filter(r => (r.rating ?? 5) === 5);
-const reviewsHtml = reviews.map(r => `
+const reviewCard = (r, prefix = '') => `
         <div class="testimonial-card reveal">
           <div class="testimonial-stars" aria-label="5 stars">★★★★★</div>
           <blockquote class="testimonial-quote">"${escapeHtml(r.quote)}"</blockquote>
           <div class="testimonial-author">
             <span class="testimonial-name">${escapeHtml(r.name)}</span>
-            <span class="testimonial-location">${escapeHtml(r.location)}${r.source ? ' &middot; ' + escapeHtml(r.source) : ''}</span>
+            <span class="testimonial-location">${escapeHtml(prefix + r.location)}${r.source ? ' &middot; ' + escapeHtml(r.source) : ''}</span>
           </div>
-        </div>`).join('\n');
+        </div>`;
+const reviewsHtml = reviews.map(r => reviewCard(r)).join('\n');
+const strataReviews = reviews.filter(r => r.strataPage);
+const strataReviewsHtml = strataReviews.map(r => reviewCard(r, 'Homeowner, ')).join('\n');
 
 const c = config.credentials;
 const credentialLines = [
@@ -213,7 +216,9 @@ const base = {
   reviewsHtml,
   hasReviews: reviews.length > 0,
   credentialsItems,
-  hasCredentials: credentialLines.length > 0,
+  showPaperwork: c.insured || c.workSafeBC,
+  strataReviewsHtml,
+  hasStrataReviews: strataReviews.length > 0,
   schemaJson: JSON.stringify(schema, null, 2).replace(/</g, '\\u003c'),
 };
 

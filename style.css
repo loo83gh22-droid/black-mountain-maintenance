@@ -761,6 +761,10 @@ img {
   display: none;
 }
 
+.testimonials-grid--2 {
+  grid-template-columns: repeat(2, 1fr);
+}
+
 @media (max-width: 900px) {
   /* One column on a phone, so three stacked cards is already a lot of
      scrolling. Show two. */
@@ -2337,6 +2341,13 @@ section[id] {
   max-width: 640px;
   line-height: 1.7;
   margin-bottom: 40px;
+}
+
+/* One-line availability note under the lede. */
+.page-lede--note {
+  margin-top: -20px;
+  font-weight: 600;
+  color: var(--gold);
 }
 
 .page-hero .section-tag {
