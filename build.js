@@ -28,28 +28,30 @@ const PAGES = [
     // truck decal quote.
     src: 'home.html', out: 'index.html', route: '/',
     title: 'Kelowna Landscaping, Lawn Care & Snow | Black Mountain Maintenance',
-    description: 'Owner-operated landscaping, lawn care, seasonal clean-ups and winter clearing in Black Mountain, Rutland and Kelowna. All-electric equipment.',
+    description: 'Owner-operated landscaping, lawn care, clean-ups and snow & ice in Black Mountain, Rutland and Kelowna. Homes, businesses and stratas.',
   },
-  // /residential and /about were removed 2026-11-16. The home page now tells
-  // the whole story in order (who I am, what I do, how it went, the pictures),
-  // so both had become near-duplicates of it, competing with it in search.
-  // Old URLs redirect from vercel.json.
-  // /service-area was removed 2026-11-16. Once the neighbourhood names came
-  // off it there was no page left, only a heading. The names now sit in the
-  // footer of every page, and areaServed in the schema below still lists them.
-  // Kept because it is a procurement page, not an audience page: contract
-  // options, communication, paperwork. None of that belongs on the home page,
-  // and it ranks for "strata landscaping Kelowna".
+  // Five plain pages since 2026-12-29: Home, Services, Our Work, About,
+  // Contact. Rob does not want pages aimed at one audience (the old strata
+  // page confused him and would confuse others), so stratas and businesses are
+  // covered in the normal pages. Old addresses redirect from vercel.json.
   {
-    // Out of the header 2026-12-08: the header carries the home page
-    // sections now. Still reached from the WHO I WORK FOR card on the home
-    // page, and it still ranks on its own.
-    src: 'strata.html', out: 'strata-property-managers.html', route: '/strata-property-managers',
-    title: 'Strata Landscaping & Grounds Maintenance Kelowna | Black Mountain Maintenance',
-    description: 'Seasonal and multi-year grounds maintenance for Kelowna stratas and property managers. Photo updates, a direct line to the owner, quiet equipment.',
+    src: 'services.html', out: 'services.html', route: '/services', nav: 'Services',
+    title: 'Landscaping & Strata Grounds Maintenance Kelowna | Black Mountain Maintenance',
+    description: 'Lawn and garden care, clean-ups, snow & ice, upgrades and seasonal contracts for Kelowna homes, businesses, stratas and property managers. Starting prices included.',
   },
   {
-    src: 'contact.html', out: 'contact.html', route: '/contact', nav: 'Request a Quote',
+    // Not /work: that folder holds the photos.
+    src: 'our-work.html', out: 'our-work.html', route: '/our-work', nav: 'Our Work',
+    title: 'Our Work: Kelowna Landscaping Photos & Reviews | Black Mountain Maintenance',
+    description: 'Before and after photos, bigger projects, a commercial strata clean-up, and Google reviews from Kelowna clients.',
+  },
+  {
+    src: 'about.html', out: 'about.html', route: '/about', nav: 'About',
+    title: 'About Rob Thompson | Black Mountain Maintenance, Kelowna',
+    description: 'Ten years building a landscape and snow company that grew to forty-five staff, now looking after homes, businesses and stratas in Kelowna.',
+  },
+  {
+    src: 'contact.html', out: 'contact.html', route: '/contact', nav: 'Contact',
     title: 'Request a Landscaping Quote | Black Mountain Maintenance',
     description: 'Request a free grounds maintenance quote for your Kelowna strata, commercial property or home. I reply within one business day.',
   },
@@ -63,20 +65,6 @@ const PAGES = [
 ];
 
 const NAV = PAGES.filter(p => p.nav);
-
-// The home page sections, carried in the header so every part of the site is
-// one click away instead of a scroll away. This replaced a separate sticky
-// strip under the hero. Absolute hrefs so they also work from /contact and
-// /strata-property-managers.
-const SECTION_NAV = [
-  { href: '/#services', label: 'What I do' },
-  { href: '/#pricing', label: 'Prices' },
-  { href: '/#where', label: 'Where' },
-  { href: '/#who-for', label: 'Who for' },
-  { href: '/#work', label: 'The work' },
-  { href: '/#testimonials', label: 'Reviews' },
-  { href: '/#answers', label: 'Questions' },
-];
 
 // ---------- template engine ----------
 
@@ -124,18 +112,15 @@ const listText = items => items.length < 2 ? items.join('')
 // time: no API, no key, no extra request, and it still works with JS off.
 const reviews = JSON.parse(fs.readFileSync(path.join(SRC, 'data', 'reviews.json'), 'utf8'))
   .filter(r => (r.rating ?? 5) === 5);
-const reviewCard = (r, prefix = '') => `
+const reviewsHtml = reviews.map(r => `
         <div class="testimonial-card reveal">
           <div class="testimonial-stars" aria-label="5 stars">★★★★★</div>
           <blockquote class="testimonial-quote">"${escapeHtml(r.quote)}"</blockquote>
           <div class="testimonial-author">
             <span class="testimonial-name">${escapeHtml(r.name)}</span>
-            <span class="testimonial-location">${escapeHtml(prefix + r.location)}${r.source ? ' &middot; ' + escapeHtml(r.source) : ''}</span>
+            <span class="testimonial-location">${escapeHtml(r.location)}${r.source ? ' &middot; ' + escapeHtml(r.source) : ''}</span>
           </div>
-        </div>`;
-const reviewsHtml = reviews.map(r => reviewCard(r)).join('\n');
-const strataReviews = reviews.filter(r => r.strataPage);
-const strataReviewsHtml = strataReviews.map(r => reviewCard(r, 'Homeowner, ')).join('\n');
+        </div>`).join('\n');
 
 const c = config.credentials;
 const credentialLines = [
@@ -153,15 +138,13 @@ const serviceAreasItems = config.serviceAreas
   .map(a => `<span class="area-chip">${escapeHtml(a)}</span>`).join('\n        ');
 
 function navHtml(page, mobile) {
-  const sections = SECTION_NAV.map(s =>
-    `<a href="${s.href}" class="nav-section">${escapeHtml(s.label)}</a>`);
   const pages = NAV.map(p => {
     const isCta = p.route === '/contact';
-    const cls = isCta ? (mobile ? 'mobile-nav-cta' : 'nav-cta') : (p.route === page.route ? 'active' : '');
+    const cls = isCta ? (mobile ? 'mobile-nav-cta' : 'nav-cta') : 'nav-section' + (p.route === page.route ? ' active' : '');
     const current = p.route === page.route ? ' aria-current="page"' : '';
     return `<a href="${p.route}"${cls ? ` class="${cls}"` : ''}${current}>${escapeHtml(p.nav)}</a>`;
   });
-  return [...sections, ...pages].join('\n      ');
+  return pages.join('\n      ');
 }
 
 const schema = {
@@ -174,7 +157,7 @@ const schema = {
   telephone: '+1-' + config.phone,
   email: config.email,
   founder: config.ownerName,
-  description: 'Owner-operated landscaping, lawn care, garden maintenance, seasonal clean-ups and winter clearing in Kelowna, BC. The owner quotes every property and does the work.',
+  description: 'Owner-operated landscaping, lawn care, garden maintenance, seasonal clean-ups and snow and ice management for homes, businesses and stratas in Kelowna, BC.',
   // Named services so search engines can match the specific thing someone
   // typed, rather than guessing from the page copy.
   hasOfferCatalog: {
@@ -184,7 +167,7 @@ const schema = {
       'Lawn and garden maintenance',
       'Seasonal clean-ups',
       'Exterior cleaning and pressure washing',
-      'Winter driveway and sidewalk clearing',
+      'Snow and ice management',
       'Landscape upgrades, decorative rock and small builds',
     ].map(s => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: s } })),
   },
@@ -217,8 +200,6 @@ const base = {
   hasReviews: reviews.length > 0,
   credentialsItems,
   showPaperwork: c.insured || c.workSafeBC,
-  strataReviewsHtml,
-  hasStrataReviews: strataReviews.length > 0,
   schemaJson: JSON.stringify(schema, null, 2).replace(/</g, '\\u003c'),
 };
 

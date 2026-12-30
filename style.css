@@ -116,9 +116,9 @@ img {
   border-bottom-color: var(--gold);
 }
 
-/* Seven tabs plus a button need the room. Below this the hamburger takes
-   over, which is why the drawer carries the same links. */
-@media (max-width: 1140px) {
+/* Below this the hamburger takes over, which is why the drawer carries the
+   same links. */
+@media (max-width: 900px) {
   .nav-links a:not(.nav-cta) {
     display: none;
   }
@@ -759,10 +759,6 @@ img {
    off you simply get the first three. */
 .testimonials-grid > .testimonial-card:nth-child(n + 4) {
   display: none;
-}
-
-.testimonials-grid--2 {
-  grid-template-columns: repeat(2, 1fr);
 }
 
 @media (max-width: 900px) {
@@ -2343,13 +2339,6 @@ section[id] {
   margin-bottom: 40px;
 }
 
-/* One-line availability note under the lede. */
-.page-lede--note {
-  margin-top: -20px;
-  font-weight: 600;
-  color: var(--gold);
-}
-
 .page-hero .section-tag {
   display: block;
 }
@@ -2646,5 +2635,79 @@ fieldset.form-group legend {
 
   .contact--page {
     padding-top: 120px;
+  }
+}
+
+/* =====================
+   FIVE PAGE LAYOUT (2026-12-29)
+   ===================== */
+.nav-links {
+  gap: 34px;
+}
+
+.nav-links a {
+  font-size: 14px;
+}
+
+.nav-links .nav-section.active {
+  border-bottom-color: var(--gold);
+}
+
+.page-hero--short {
+  padding: 150px 0 56px;
+}
+
+.page-hero--short .page-lede {
+  margin-bottom: 0;
+}
+
+/* The short cards on the home page: a name and one line each. */
+.service-card--brief p {
+  color: var(--gray-light);
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* Our Work shows every review. Five cards sit as three over two. */
+.testimonials-grid--all > .testimonial-card:nth-child(n) {
+  display: flex;
+}
+
+@media (min-width: 901px) {
+  .testimonials-grid--all {
+    grid-template-columns: repeat(6, 1fr);
+  }
+  .testimonials-grid--all > .testimonial-card {
+    grid-column: span 2;
+  }
+  .testimonials-grid--all > .testimonial-card:nth-child(3n + 1):nth-last-child(2),
+  .testimonials-grid--all > .testimonial-card:nth-child(3n + 2):last-child {
+    grid-column: span 3;
+  }
+}
+
+@media (max-width: 600px) {
+  .page-hero--short {
+    padding: 120px 0 40px;
+  }
+}
+
+.cta-band-reply {
+  margin-bottom: 24px;
+}
+
+.pricing {
+  padding-bottom: 72px;
+}
+
+@media (max-width: 900px) {
+  /* Heading over text, not beside it. */
+  .trust-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  /* The drawer has Contact, and on a phone so does the bar at the bottom. */
+  .nav-links {
+    display: none;
   }
 }

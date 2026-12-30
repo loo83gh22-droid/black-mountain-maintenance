@@ -1,0 +1,164 @@
+  <section class="page-hero page-hero--short">
+    <div class="container">
+      <span class="section-tag">Services</span>
+      <h1 class="page-title">Landscaping and grounds maintenance in Kelowna.</h1>
+      <p class="page-lede">For homes, businesses and stratas. Maintenance keeps a property right and upgrades make it better. If it is not on the list, ask anyway.</p>
+    </div>
+  </section>
+
+  <section class="services" id="services">
+    <div class="container">
+      <div class="services-grid">
+        <div class="service-card reveal">
+          <div class="service-number">01</div>
+          <h3>Lawn &amp; Garden</h3>
+          <ul class="service-list">
+            <li>Weekly lawn maintenance</li>
+            <li>Edging and trimming</li>
+            <li>Shrub and perennial cutbacks</li>
+            <li>Shrub and tree pruning</li>
+            <li>Bed refreshes, mulch and planting</li>
+            <li>Fertilizing, overseeding &amp; lawn repair</li>
+            <li>Power raking &amp; dethatching</li>
+            <li>Sprinkler startup &amp; irrigation repairs</li>
+          </ul>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-number">02</div>
+          <h3>Seasonal Clean-Ups</h3>
+          <ul class="service-list">
+            <li>Spring clean-up &amp; yard prep</li>
+            <li>Fall clean-up &amp; leaf removal</li>
+            <li>Overgrown property resets</li>
+            <li>Gutter cleaning</li>
+            <li>Green waste hauled away</li>
+          </ul>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-number">03</div>
+          <h3>Exterior Cleaning</h3>
+          <ul class="service-list">
+            <li>Pressure washing driveways, patios and walkways</li>
+            <li>Moss removal from stone and steps</li>
+            <li>Deck cleaning</li>
+          </ul>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-number">04</div>
+          <h3>Snow &amp; Ice</h3>
+          <ul class="service-list">
+            <li>Snow cleared and ice treated all winter</li>
+            <li>Cleared more than once when a storm runs for days</li>
+            <li>Exposed aggregate and stamped concrete cleared by hand, so they stay unmarked</li>
+            <li>Every visit logged with the date and time</li>
+            <li>One price for the season, not a charge every time it snows</li>
+          </ul>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-number">05</div>
+          <h3>Upgrades &amp; Builds</h3>
+          <ul class="service-list">
+            <li>Decorative rock and stone laid over landscape fabric</li>
+            <li>Garden beds rebuilt, reshaped and re-edged</li>
+            <li>Paver repairs and step rebuilds</li>
+            <li>Wooden landings and steps pulled out and rebuilt</li>
+            <li>Stone paths and boulder edging</li>
+            <li>Topsoil, lawn repair and overseeding</li>
+            <li>Plant removal, replanting and bed refreshes</li>
+          </ul>
+          <a href="/our-work#projects" class="card-link">See a recent build &rarr;</a>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-number">06</div>
+          <h3>Permanent Outdoor Lighting</h3>
+          <ul class="service-list">
+            <li>Govee and similar permanent LED systems installed</li>
+            <li>Every fixture screw-mounted to the fascia, not stuck on, so it holds through a winter</li>
+            <li>Cabling tucked and fastened out of sight</li>
+            <li>Up all year. Any colour, any holiday, run from your phone</li>
+            <li>Controller paired and set up before I leave</li>
+            <li>Worked off scaffolding, so nothing is leaning on your gutters</li>
+          </ul>
+          <a href="/our-work#projects" class="card-link">See a lighting install &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTRACTS. For everyone, not one audience. Replaced the strata page
+       2026-12-29, whose old address redirects here. -->
+  <section class="services" id="contracts">
+    <div class="container">
+      <div class="section-header center">
+        <h2 class="section-title">SEASONAL CONTRACTS</h2>
+        <p class="work-context">For homes, businesses, strata councils and property managers who want the grounds looked after all year with one person to call.</p>
+      </div>
+      <ul class="check-grid">
+        <li class="reveal"><span class="check">✓</span> Set price, set schedule, clear scope</li>
+        <li class="reveal"><span class="check">✓</span> One season, or multi-year with locked-in pricing</li>
+        <li class="reveal"><span class="check">✓</span> Photo updates, so you know what was done</li>
+        <li class="reveal"><span class="check">✓</span> Every snow visit logged with the date and time</li>
+        <li class="reveal"><span class="check">✓</span> Extra work quoted before it starts</li>
+        <li class="reveal"><span class="check">✓</span> Replies {{quoteReplyTime}}</li>
+      </ul>
+    </div>
+  </section>
+
+{{#if hasStartingPrices}}
+  <!-- STARTING PRICES. Real floors out of the invoice history, not marketing
+       numbers. Edit them in site.config.js. -->
+  <section class="pricing" id="pricing">
+    <div class="container">
+      <div class="section-header center">
+        <h2 class="section-title">WHAT IT STARTS AT</h2>
+        <p class="work-context">The rates below are a starting point to give you an idea for having some work done.</p>
+      </div>
+      <div class="services-grid">
+{{{startingPricesHtml}}}
+      </div>
+      <div class="price-cta reveal">
+        <p>Exterior cleaning and upgrade work is quoted per job, because the range is too wide for a starting price to mean anything.</p>
+        <a href="{{smsHref}}" class="btn-primary">Text a photo for a ballpark</a>
+        <span class="price-cta-or">or <a href="/contact">send the details</a></span>
+      </div>
+    </div>
+  </section>
+{{/if}}
+
+  <section class="areas" id="where">
+    <div class="container">
+      <div class="section-header center">
+        <h2 class="section-title">WHERE I WORK</h2>
+        <p class="work-context">Kelowna, and close to home on purpose. Nearly everything I look after sits within about fifteen minutes of my own driveway, which is how I get to you quickly and keep turning up.</p>
+      </div>
+      <div class="area-chips reveal">
+        {{{serviceAreasItems}}}
+      </div>
+      <p class="area-note">Not on the list? If you are in Kelowna it is still worth asking. <a href="/contact">Send me the address</a>.</p>
+    </div>
+  </section>
+
+  <section class="answers" id="answers">
+    <div class="container">
+      <div class="section-header center">
+        <h2 class="section-title">STRAIGHT ANSWERS</h2>
+        <p class="work-context">The things everybody wonders before they call, and almost nobody asks.</p>
+      </div>
+      <div class="answers-grid">
+        <div class="answer reveal">
+          <h3>What does it cost?</h3>
+          <p>The starting prices above are real ones off real invoices, not numbers picked because they look good on a website. What you will not find is a full price list, because no two yards are the same size and anybody handing you one has not seen yours. Your number gets worked out in front of you and put in writing before a single thing happens. A one-off clean-up is usually a day. Ongoing maintenance is a set price per visit, agreed before the first one.</p>
+        </div>
+        <div class="answer reveal">
+          <h3>Is my job too small?</h3>
+          <p>No, and I mean that. One overgrown bed is a perfectly good way to meet. Plenty of the properties I look after every week started as a single job someone had been quietly avoiding since spring. And if it honestly is not worth paying me for, I will say so and you can keep your money.</p>
+        </div>
+        <div class="answer reveal">
+          <h3>How soon can you look at it?</h3>
+          <p>Usually inside a week, mostly because everything I look after sits within about fifteen minutes of my own driveway. I reply {{quoteReplyTime}}. Send a photo and I can give you a ballpark right away. The firm price comes once I have walked the property.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+{{> cta-band}}

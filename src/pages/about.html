@@ -1,0 +1,96 @@
+  <section class="page-hero page-hero--short">
+    <div class="container">
+      <span class="section-tag">About</span>
+      <h1 class="page-title">You deal with the owner.</h1>
+      <p class="page-lede">A career spent building and running landscape and snow operations, now looking after properties here in Kelowna.</p>
+    </div>
+  </section>
+
+  <section class="about about--page" id="who">
+    <div class="about-inner">
+      <div class="about-text">
+        <p>I am {{ownerName}}. I walk your property, I stand behind the work, and when something needs saying you hear it from me rather than from an office. What sits behind that is a career spent running landscape and snow operations, not just working in them. Single family homes, businesses and stratas.</p>
+        <p>I spent ten years in landscaping in Fort McMurray, two running my own company and eight as a partner in Creative Industries, where we grew from $600,000 to $7 million a year with 45 staff across landscape, construction and snow. I was the one scheduling the crews, pricing the contracts and answering to the clients when it went wrong. I then ran the parking lot operations division for Mountain Home Services across the Okanagan, from Armstrong to Peachland. I studied Geography and started out as an environmental technologist. I live here in Kelowna with my wife and our two boys.</p>
+        <h2 class="about-subhead">How I work</h2>
+        <ul class="about-list">
+          <li><span class="check">&#10003;</span> Show up when I said I would</li>
+          <li><span class="check">&#10003;</span> Say what it will cost before I start</li>
+          <li><span class="check">&#10003;</span> Tell you when something does not need doing</li>
+          <li><span class="check">&#10003;</span> Leave every property better than I found it</li>
+        </ul>
+      </div>
+      <div class="about-visual">
+        <!-- Deliberately NOT the truck portrait from the hero. The same photo
+             twice on one page is a wasted slot, and on a page that sells on
+             pictures the work is the better answer to "who is this". -->
+        <figure class="about-figure">
+          <picture>
+            <source srcset="/work/who-1.webp" type="image/webp">
+            <img class="about-photo" src="/work/who-1.jpg" alt="A finished front bed at a Kelowna home: ornamental grasses and blue fescue set in pale crushed rock, with feature stone and a clean edge cut against the lawn" width="900" height="1200" loading="lazy" decoding="async" />
+          </picture>
+          <figcaption>A front bed finished in stone. The grasses stayed, the rest was rebuilt around them.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="trust" aria-label="Why choose {{businessName}}">
+    <div class="container">
+      <ul class="trust-grid trust-grid--3">
+        <li class="trust-item reveal">
+          <span class="trust-value">Run By The Owner</span>
+          <span class="trust-label">The person who quotes your property is the person responsible for it. Behind that, ten years building a landscape and snow company that grew to forty-five staff.</span>
+        </li>
+        <li class="trust-item reveal">
+          <span class="trust-value">Measured, Not Guessed</span>
+          <span class="trust-label">I measure the beds, the lawn and the distances, so the number you get is worked out rather than eyeballed.</span>
+        </li>
+        <li class="trust-item reveal">
+          <span class="trust-value">A Little Less Of A Disturbance</span>
+          <span class="trust-label">All battery, no two-stroke scream. I can start early and be gone before the coffee is cold, and your neighbours are none the wiser.</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="process" id="process">
+    <div class="container">
+      <div class="section-header center">
+        <h2 class="section-title">HOW IT WORKS</h2>
+      </div>
+      <div class="process-grid">
+        <div class="process-step reveal">
+          <span class="process-number">01</span>
+          <h3>Reach out</h3>
+          <p>Call, text me a photo, or send a note with your address and what is bugging you.</p>
+        </div>
+        <div class="process-step reveal">
+          <span class="process-number">02</span>
+          <h3>I walk your property</h3>
+          <p>We walk it together so you can point at the bits that annoy you. I measure the beds, the lawn and the access while I am there, and the price follows in writing.</p>
+        </div>
+        <div class="process-step reveal">
+          <span class="process-number">03</span>
+          <h3>I get it done</h3>
+          <p>Once you are happy, I get to work. Then I keep turning up, season after season, so you stop having to think about it.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+{{#if showPaperwork}}
+  <!-- PAPERWORK: hidden until insured or workSafeBC is true in site.config.js,
+       because one line on its own points at what is missing. -->
+  <section class="process">
+    <div class="container narrow">
+      <div class="section-header center">
+        <h2 class="section-title">THE PAPERWORK</h2>
+      </div>
+      <ul class="about-list credential-list">
+          {{{credentialsItems}}}
+      </ul>
+    </div>
+  </section>
+{{/if}}
+
+{{> cta-band}}

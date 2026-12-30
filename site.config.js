@@ -48,17 +48,17 @@ module.exports = {
       note: "These vary depending on the time of year and your project.",
     },
     {
-      service: "Winter Maintenance",
+      service: "Snow &amp; Ice",
       price: "$875",
       unit: "for the season",
-      note: "Driveways, walks and entries cleared by hand, however often it snows. A season price, not a per visit charge.",
+      note: "However often it snows. A season price, not a per visit charge.",
     },
   ],
 
-  // Shown on the Residential page. Change it with the season.
+  // The closing band on every page. Change it with the season.
   seasonalNote: {
-    title: "Winter driveway clearing is booking now",
-    text: "Driveways and sidewalks cleared all winter for one seasonal price, not a charge every time it snows. Cleared by hand, so exposed aggregate and stamped concrete come through the winter unmarked.",
+    title: "Booking 2027 now",
+    text: "Weekly maintenance, spring clean-ups and landscape projects for the 2027 season. Need snow & ice looked after this winter? Ask me about that too.",
   },
 
   credentials: {

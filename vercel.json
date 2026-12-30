@@ -4,17 +4,17 @@
   "redirects": [
     {
       "source": "/residential",
-      "destination": "/",
-      "permanent": true
-    },
-    {
-      "source": "/about",
-      "destination": "/",
+      "destination": "/services",
       "permanent": true
     },
     {
       "source": "/service-area",
-      "destination": "/",
+      "destination": "/services",
+      "permanent": true
+    },
+    {
+      "source": "/strata-property-managers",
+      "destination": "/services",
       "permanent": true
     }
   ]

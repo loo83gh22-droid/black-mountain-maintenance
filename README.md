@@ -61,25 +61,27 @@ Vercel auto-deploys within ~60 seconds. Never edit the generated `.html` files d
 |------|-------------|
 | `site.config.js` | **Business facts**: phone, email, service areas, reply time, seasonal note, credential flags, capability PDF. Credential lines only show when their flag is `true`; empty links are hidden. |
 | `src/layout.html` | Shared head, nav, footer and mobile call bar |
-| `src/pages/*.html` | Page content: home, strata, residential, about, service-area, contact |
+| `src/pages/*.html` | Page content: home, services, our-work, about, contact, review |
 | `src/partials/cta-band.html` | Closing "Now booking" band reused on several pages |
-| `src/data/reviews.json` | Approved review snippets. Empty list hides the reviews section. |
+| `src/data/reviews.json` | Approved review snippets. Empty list hides the reviews sections. |
 | `build.js` | Generates the six `.html` pages, `sitemap.xml` and `robots.txt` from the above. No dependencies. |
 | `style.css` | All styles and responsive layout |
 | `script.js` | Nav, scroll reveal, mobile menu, quote form (pre-selects `?type=`, validates, sends via Web3Forms) |
-| `vercel.json` | Clean URLs (`/strata-property-managers` serves `strata-property-managers.html`) |
+| `vercel.json` | Clean URLs (`/services` serves `services.html`) and forwards from old addresses |
 | `.vercelignore` | Keeps `src/`, `build.js` and the config off the public site |
 
 ## Site Structure
 
 | Route | Page |
 |---|---|
-| `/` | Home: hero, trust strip, services preview, how it works, before & after, reviews, CTA |
-| `/strata-property-managers` | Strata & Property Managers (main revenue page) |
-| `/residential` | Residential services + seasonal note |
-| `/about` | About |
-| `/service-area` | Service area list from config |
-| `/contact` | Request a Quote form (`?type=strata`, `residential` or `commercial` pre-selects property type) |
+| `/` | Home: short overview, recent work, reviews |
+| `/services` | Services, seasonal contracts, starting prices, areas, common questions |
+| `/our-work` | Photos, projects and all reviews |
+| `/about` | Rob's background and how the work goes |
+| `/contact` | Phone and quote form |
+| `/review` | Review request page for QR codes and texts (not in the menu or search) |
+
+Old addresses (`/strata-property-managers`, `/residential`, `/service-area`) forward to `/services`.
 
 ## Deployment Pipeline
 
