@@ -58,7 +58,7 @@ module.exports = {
   // Shown on the Residential page. Change it with the season.
   seasonalNote: {
     title: "Winter driveway clearing is booking now",
-    text: "Driveways and sidewalks cleared all winter for one seasonal price, not a charge every time it snows. Cleared by hand, so exposed aggregate and stamped concrete come through the winter unmarked. Spots are limited and they go early.",
+    text: "Driveways and sidewalks cleared all winter for one seasonal price, not a charge every time it snows. Cleared by hand, so exposed aggregate and stamped concrete come through the winter unmarked.",
   },
 
   credentials: {
